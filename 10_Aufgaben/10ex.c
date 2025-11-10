@@ -12,7 +12,7 @@ Geben Sie die drittkleinste ungerade natürliche Zahl zurück. Lesen Sie außerd
 Tipp: gemeint ist die Zahl zwischen vier und sechs.
 */
 int return_five() {
-    return 0;
+    return 5;
 }
 
 /*
